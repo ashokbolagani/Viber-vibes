@@ -200,7 +200,7 @@ spec:
               echo "DB is ready!"
       containers:
         - name: backend
-          image: ghcr.io/ashokbolagani/Viber-vibes/jerney-backend:e25964f
+          image: ghcr.io/ashokbolagani/Viber-vibes/jerney-backend:27d65d0
           ports:
             - containerPort: 5000
               protocol: TCP
@@ -307,7 +307,7 @@ spec:
           effect: "NoSchedule"
       containers:
         - name: frontend
-          image: ghcr.io/ashokbolagani/Viber-vibes/jerney-frontend:e25964f
+          image: ghcr.io/ashokbolagani/Viber-vibes/jerney-frontend:27d65d0
           ports:
             - containerPort: 8080
               protocol: TCP
